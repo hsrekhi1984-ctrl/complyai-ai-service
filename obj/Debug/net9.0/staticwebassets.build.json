@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "2WfhZuvfpRTn7NE+zcTa/vNWH4h65s7h7nc/hYXrV8Q=",
+  "Source": "complyai-ai-service",
+  "BasePath": "_content/complyai-ai-service",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

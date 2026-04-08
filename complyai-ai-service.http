@@ -1,0 +1,6 @@
+@complyai_ai_service_HostAddress = http://localhost:5076
+
+GET {{complyai_ai_service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
